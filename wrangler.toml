@@ -1,7 +1,6 @@
 name = "astro-with-tanstack"
 compatibility_date = "2025-06-04"
 compatibility_flags = ["nodejs_compat"]
-account_id = "817ec8f792eea2e272a0a6cf03ccb57d"
 
 [[routes]]
 pattern = "astro-with-tanstack.casoon.dev"
