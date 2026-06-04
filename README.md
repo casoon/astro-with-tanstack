@@ -1,8 +1,8 @@
 # Astro with TanStack
 
-Open-source demo and starter template for building modern admin interfaces with Astro, Svelte, and TanStack.
+Open-source demo and starter template for building modern admin interfaces with Astro, Svelte, and TanStack — **without React**.
 
-This project is both a working demo app and a template-style reference implementation. It shows how Astro can provide the app shell and API routes, while Svelte handles interactive UI islands. TanStack Query is used for server-state cache behavior, and TanStack Table Core powers the issue table inside a Svelte component.
+This project is both a working demo app and a template-style reference implementation. It shows how Astro can provide the app shell and API routes, while Svelte handles interactive UI islands. TanStack Query is used for server-state cache behavior, and TanStack Table Core powers the issue table inside a Svelte component. No React dependency is involved at any layer of the stack.
 
 You can treat this repository in two ways:
 
