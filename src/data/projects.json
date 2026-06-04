@@ -1,0 +1,5 @@
+[
+  { "id": "project_001", "customerId": "customer_001", "name": "Client Portal", "status": "active", "health": "good" },
+  { "id": "project_002", "customerId": "customer_002", "name": "Ops Dashboard", "status": "review", "health": "warning" },
+  { "id": "project_003", "customerId": "customer_003", "name": "Checkout Refresh", "status": "active", "health": "critical" }
+]

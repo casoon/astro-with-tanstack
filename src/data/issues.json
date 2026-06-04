@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "issue_001",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Add approval status per portal page #001",
+    "description": "Template seed issue 001 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Mara Chen",
+    "labels": [
+      "approval",
+      "query"
+    ],
+    "updatedAt": "2026-06-01T08:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_002",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Fix stale project health indicator #002",
+    "description": "Template seed issue 002 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Jon Bell",
+    "labels": [
+      "frontend",
+      "dashboard"
+    ],
+    "updatedAt": "2026-05-02T09:30:00Z",
+    "dueDate": "2026-06-06"
+  },
+  {
+    "id": "issue_003",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Document TanStack Query key strategy #003",
+    "description": "Template seed issue 003 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "api",
+      "analytics"
+    ],
+    "updatedAt": "2026-04-03T10:30:00Z",
+    "dueDate": "2026-06-07"
+  },
+  {
+    "id": "issue_004",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "change-request",
+    "title": "Add campaign filter to revenue widgets #004",
+    "description": "Template seed issue 004 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Noah Klein",
+    "labels": [
+      "health",
+      "table"
+    ],
+    "updatedAt": "2026-06-04T11:30:00Z",
+    "dueDate": "2026-06-08"
+  },
+  {
+    "id": "issue_005",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Create reusable admin table shell #005",
+    "description": "Template seed issue 005 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "docs",
+      "ui"
+    ],
+    "updatedAt": "2026-05-05T12:30:00Z",
+    "dueDate": "2026-06-09"
+  },
+  {
+    "id": "issue_006",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Prevent overflowing labels on mobile #006",
+    "description": "Template seed issue 006 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "query",
+      "responsive"
+    ],
+    "updatedAt": "2026-04-06T13:30:00Z",
+    "dueDate": "2026-06-10"
+  },
+  {
+    "id": "issue_007",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Add keyboard focus state to filters #007",
+    "description": "Template seed issue 007 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Priya Nair",
+    "labels": [
+      "dashboard",
+      "cache"
+    ],
+    "updatedAt": "2026-06-07T14:30:00Z",
+    "dueDate": "2026-06-11"
+  },
+  {
+    "id": "issue_008",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Persist table density preference locally #008",
+    "description": "Template seed issue 008 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Tom Becker",
+    "labels": [
+      "analytics",
+      "template"
+    ],
+    "updatedAt": "2026-05-08T15:30:00Z",
+    "dueDate": "2026-06-12"
+  },
+  {
+    "id": "issue_009",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Expose project status in API response #009",
+    "description": "Template seed issue 009 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Mara Chen",
+    "labels": [
+      "table",
+      "accessibility"
+    ],
+    "updatedAt": "2026-04-09T16:30:00Z",
+    "dueDate": "2026-06-13"
+  },
+  {
+    "id": "issue_010",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Improve empty state for filtered tables #010",
+    "description": "Template seed issue 010 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Jon Bell",
+    "labels": [
+      "ui",
+      "filters"
+    ],
+    "updatedAt": "2026-06-10T17:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_011",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "change-request",
+    "title": "Add grouped issue sections #011",
+    "description": "Template seed issue 011 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "responsive",
+      "pagination"
+    ],
+    "updatedAt": "2026-05-11T08:30:00Z",
+    "dueDate": "2026-06-15"
+  },
+  {
+    "id": "issue_012",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Refine dashboard activity copy #012",
+    "description": "Template seed issue 012 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Noah Klein",
+    "labels": [
+      "cache",
+      "approval"
+    ],
+    "updatedAt": "2026-04-12T09:30:00Z",
+    "dueDate": "2026-06-16"
+  },
+  {
+    "id": "issue_013",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Add approval status per portal page #013",
+    "description": "Template seed issue 013 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "template",
+      "frontend"
+    ],
+    "updatedAt": "2026-06-13T10:30:00Z",
+    "dueDate": "2026-06-17"
+  },
+  {
+    "id": "issue_014",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Fix stale project health indicator #014",
+    "description": "Template seed issue 014 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "accessibility",
+      "api"
+    ],
+    "updatedAt": "2026-05-14T11:30:00Z",
+    "dueDate": "2026-06-18"
+  },
+  {
+    "id": "issue_015",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Document TanStack Query key strategy #015",
+    "description": "Template seed issue 015 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Priya Nair",
+    "labels": [
+      "filters",
+      "health"
+    ],
+    "updatedAt": "2026-04-15T12:30:00Z",
+    "dueDate": "2026-06-19"
+  },
+  {
+    "id": "issue_016",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Add campaign filter to revenue widgets #016",
+    "description": "Template seed issue 016 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Tom Becker",
+    "labels": [
+      "pagination",
+      "docs"
+    ],
+    "updatedAt": "2026-06-16T13:30:00Z",
+    "dueDate": "2026-06-20"
+  },
+  {
+    "id": "issue_017",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Create reusable admin table shell #017",
+    "description": "Template seed issue 017 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Mara Chen",
+    "labels": [
+      "approval",
+      "query"
+    ],
+    "updatedAt": "2026-05-17T14:30:00Z",
+    "dueDate": "2026-06-21"
+  },
+  {
+    "id": "issue_018",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "change-request",
+    "title": "Prevent overflowing labels on mobile #018",
+    "description": "Template seed issue 018 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Jon Bell",
+    "labels": [
+      "frontend",
+      "dashboard"
+    ],
+    "updatedAt": "2026-04-18T15:30:00Z",
+    "dueDate": "2026-06-22"
+  },
+  {
+    "id": "issue_019",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Add keyboard focus state to filters #019",
+    "description": "Template seed issue 019 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "api",
+      "analytics"
+    ],
+    "updatedAt": "2026-06-19T16:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_020",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Persist table density preference locally #020",
+    "description": "Template seed issue 020 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Noah Klein",
+    "labels": [
+      "health",
+      "table"
+    ],
+    "updatedAt": "2026-05-20T17:30:00Z",
+    "dueDate": "2026-06-24"
+  },
+  {
+    "id": "issue_021",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Expose project status in API response #021",
+    "description": "Template seed issue 021 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "docs",
+      "ui"
+    ],
+    "updatedAt": "2026-04-21T08:30:00Z",
+    "dueDate": "2026-06-25"
+  },
+  {
+    "id": "issue_022",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Improve empty state for filtered tables #022",
+    "description": "Template seed issue 022 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "query",
+      "responsive"
+    ],
+    "updatedAt": "2026-06-22T09:30:00Z",
+    "dueDate": "2026-06-26"
+  },
+  {
+    "id": "issue_023",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Add grouped issue sections #023",
+    "description": "Template seed issue 023 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Priya Nair",
+    "labels": [
+      "dashboard",
+      "cache"
+    ],
+    "updatedAt": "2026-05-23T10:30:00Z",
+    "dueDate": "2026-06-27"
+  },
+  {
+    "id": "issue_024",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Refine dashboard activity copy #024",
+    "description": "Template seed issue 024 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Tom Becker",
+    "labels": [
+      "analytics",
+      "template"
+    ],
+    "updatedAt": "2026-04-24T11:30:00Z",
+    "dueDate": "2026-06-05"
+  },
+  {
+    "id": "issue_025",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "change-request",
+    "title": "Add approval status per portal page #025",
+    "description": "Template seed issue 025 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Mara Chen",
+    "labels": [
+      "table",
+      "accessibility"
+    ],
+    "updatedAt": "2026-06-25T12:30:00Z",
+    "dueDate": "2026-06-06"
+  },
+  {
+    "id": "issue_026",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Fix stale project health indicator #026",
+    "description": "Template seed issue 026 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Jon Bell",
+    "labels": [
+      "ui",
+      "filters"
+    ],
+    "updatedAt": "2026-05-26T13:30:00Z",
+    "dueDate": "2026-06-07"
+  },
+  {
+    "id": "issue_027",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Document TanStack Query key strategy #027",
+    "description": "Template seed issue 027 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "responsive",
+      "pagination"
+    ],
+    "updatedAt": "2026-04-27T14:30:00Z",
+    "dueDate": "2026-06-08"
+  },
+  {
+    "id": "issue_028",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Add campaign filter to revenue widgets #028",
+    "description": "Template seed issue 028 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Noah Klein",
+    "labels": [
+      "cache",
+      "approval"
+    ],
+    "updatedAt": "2026-06-28T15:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_029",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Create reusable admin table shell #029",
+    "description": "Template seed issue 029 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "template",
+      "frontend"
+    ],
+    "updatedAt": "2026-05-01T16:30:00Z",
+    "dueDate": "2026-06-10"
+  },
+  {
+    "id": "issue_030",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Prevent overflowing labels on mobile #030",
+    "description": "Template seed issue 030 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "accessibility",
+      "api"
+    ],
+    "updatedAt": "2026-04-02T17:30:00Z",
+    "dueDate": "2026-06-11"
+  },
+  {
+    "id": "issue_031",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Add keyboard focus state to filters #031",
+    "description": "Template seed issue 031 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Priya Nair",
+    "labels": [
+      "filters",
+      "health"
+    ],
+    "updatedAt": "2026-06-03T08:30:00Z",
+    "dueDate": "2026-06-12"
+  },
+  {
+    "id": "issue_032",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "change-request",
+    "title": "Persist table density preference locally #032",
+    "description": "Template seed issue 032 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Tom Becker",
+    "labels": [
+      "pagination",
+      "docs"
+    ],
+    "updatedAt": "2026-05-04T09:30:00Z",
+    "dueDate": "2026-06-13"
+  },
+  {
+    "id": "issue_033",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Expose project status in API response #033",
+    "description": "Template seed issue 033 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Mara Chen",
+    "labels": [
+      "approval",
+      "query"
+    ],
+    "updatedAt": "2026-04-05T10:30:00Z",
+    "dueDate": "2026-06-14"
+  },
+  {
+    "id": "issue_034",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Improve empty state for filtered tables #034",
+    "description": "Template seed issue 034 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Jon Bell",
+    "labels": [
+      "frontend",
+      "dashboard"
+    ],
+    "updatedAt": "2026-06-06T11:30:00Z",
+    "dueDate": "2026-06-15"
+  },
+  {
+    "id": "issue_035",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Add grouped issue sections #035",
+    "description": "Template seed issue 035 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "api",
+      "analytics"
+    ],
+    "updatedAt": "2026-05-07T12:30:00Z",
+    "dueDate": "2026-06-16"
+  },
+  {
+    "id": "issue_036",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Refine dashboard activity copy #036",
+    "description": "Template seed issue 036 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Noah Klein",
+    "labels": [
+      "health",
+      "table"
+    ],
+    "updatedAt": "2026-04-08T13:30:00Z",
+    "dueDate": "2026-06-17"
+  },
+  {
+    "id": "issue_037",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Add approval status per portal page #037",
+    "description": "Template seed issue 037 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "docs",
+      "ui"
+    ],
+    "updatedAt": "2026-06-09T14:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_038",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Fix stale project health indicator #038",
+    "description": "Template seed issue 038 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "query",
+      "responsive"
+    ],
+    "updatedAt": "2026-05-10T15:30:00Z",
+    "dueDate": "2026-06-19"
+  },
+  {
+    "id": "issue_039",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "change-request",
+    "title": "Document TanStack Query key strategy #039",
+    "description": "Template seed issue 039 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Priya Nair",
+    "labels": [
+      "dashboard",
+      "cache"
+    ],
+    "updatedAt": "2026-04-11T16:30:00Z",
+    "dueDate": "2026-06-20"
+  },
+  {
+    "id": "issue_040",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Add campaign filter to revenue widgets #040",
+    "description": "Template seed issue 040 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Tom Becker",
+    "labels": [
+      "analytics",
+      "template"
+    ],
+    "updatedAt": "2026-06-12T17:30:00Z",
+    "dueDate": "2026-06-21"
+  },
+  {
+    "id": "issue_041",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Create reusable admin table shell #041",
+    "description": "Template seed issue 041 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Mara Chen",
+    "labels": [
+      "table",
+      "accessibility"
+    ],
+    "updatedAt": "2026-05-13T08:30:00Z",
+    "dueDate": "2026-06-22"
+  },
+  {
+    "id": "issue_042",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Prevent overflowing labels on mobile #042",
+    "description": "Template seed issue 042 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Jon Bell",
+    "labels": [
+      "ui",
+      "filters"
+    ],
+    "updatedAt": "2026-04-14T09:30:00Z",
+    "dueDate": "2026-06-23"
+  },
+  {
+    "id": "issue_043",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Add keyboard focus state to filters #043",
+    "description": "Template seed issue 043 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "responsive",
+      "pagination"
+    ],
+    "updatedAt": "2026-06-15T10:30:00Z",
+    "dueDate": "2026-06-24"
+  },
+  {
+    "id": "issue_044",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Persist table density preference locally #044",
+    "description": "Template seed issue 044 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Noah Klein",
+    "labels": [
+      "cache",
+      "approval"
+    ],
+    "updatedAt": "2026-05-16T11:30:00Z",
+    "dueDate": "2026-06-25"
+  },
+  {
+    "id": "issue_045",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Expose project status in API response #045",
+    "description": "Template seed issue 045 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "template",
+      "frontend"
+    ],
+    "updatedAt": "2026-04-17T12:30:00Z",
+    "dueDate": "2026-06-26"
+  },
+  {
+    "id": "issue_046",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "change-request",
+    "title": "Improve empty state for filtered tables #046",
+    "description": "Template seed issue 046 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "accessibility",
+      "api"
+    ],
+    "updatedAt": "2026-06-18T13:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_047",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Add grouped issue sections #047",
+    "description": "Template seed issue 047 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Priya Nair",
+    "labels": [
+      "filters",
+      "health"
+    ],
+    "updatedAt": "2026-05-19T14:30:00Z",
+    "dueDate": "2026-06-05"
+  },
+  {
+    "id": "issue_048",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Refine dashboard activity copy #048",
+    "description": "Template seed issue 048 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Tom Becker",
+    "labels": [
+      "pagination",
+      "docs"
+    ],
+    "updatedAt": "2026-04-20T15:30:00Z",
+    "dueDate": "2026-06-06"
+  },
+  {
+    "id": "issue_049",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Add approval status per portal page #049",
+    "description": "Template seed issue 049 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Mara Chen",
+    "labels": [
+      "approval",
+      "query"
+    ],
+    "updatedAt": "2026-06-21T16:30:00Z",
+    "dueDate": "2026-06-07"
+  },
+  {
+    "id": "issue_050",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Fix stale project health indicator #050",
+    "description": "Template seed issue 050 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Jon Bell",
+    "labels": [
+      "frontend",
+      "dashboard"
+    ],
+    "updatedAt": "2026-05-22T17:30:00Z",
+    "dueDate": "2026-06-08"
+  },
+  {
+    "id": "issue_051",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Document TanStack Query key strategy #051",
+    "description": "Template seed issue 051 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "api",
+      "analytics"
+    ],
+    "updatedAt": "2026-04-23T08:30:00Z",
+    "dueDate": "2026-06-09"
+  },
+  {
+    "id": "issue_052",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Add campaign filter to revenue widgets #052",
+    "description": "Template seed issue 052 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Noah Klein",
+    "labels": [
+      "health",
+      "table"
+    ],
+    "updatedAt": "2026-06-24T09:30:00Z",
+    "dueDate": "2026-06-10"
+  },
+  {
+    "id": "issue_053",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "change-request",
+    "title": "Create reusable admin table shell #053",
+    "description": "Template seed issue 053 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "docs",
+      "ui"
+    ],
+    "updatedAt": "2026-05-25T10:30:00Z",
+    "dueDate": "2026-06-11"
+  },
+  {
+    "id": "issue_054",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Prevent overflowing labels on mobile #054",
+    "description": "Template seed issue 054 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "query",
+      "responsive"
+    ],
+    "updatedAt": "2026-04-26T11:30:00Z",
+    "dueDate": "2026-06-12"
+  },
+  {
+    "id": "issue_055",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Add keyboard focus state to filters #055",
+    "description": "Template seed issue 055 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Priya Nair",
+    "labels": [
+      "dashboard",
+      "cache"
+    ],
+    "updatedAt": "2026-06-27T12:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_056",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Persist table density preference locally #056",
+    "description": "Template seed issue 056 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Tom Becker",
+    "labels": [
+      "analytics",
+      "template"
+    ],
+    "updatedAt": "2026-05-28T13:30:00Z",
+    "dueDate": "2026-06-14"
+  },
+  {
+    "id": "issue_057",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Expose project status in API response #057",
+    "description": "Template seed issue 057 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Mara Chen",
+    "labels": [
+      "table",
+      "accessibility"
+    ],
+    "updatedAt": "2026-04-01T14:30:00Z",
+    "dueDate": "2026-06-15"
+  },
+  {
+    "id": "issue_058",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Improve empty state for filtered tables #058",
+    "description": "Template seed issue 058 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Jon Bell",
+    "labels": [
+      "ui",
+      "filters"
+    ],
+    "updatedAt": "2026-06-02T15:30:00Z",
+    "dueDate": "2026-06-16"
+  },
+  {
+    "id": "issue_059",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Add grouped issue sections #059",
+    "description": "Template seed issue 059 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "responsive",
+      "pagination"
+    ],
+    "updatedAt": "2026-05-03T16:30:00Z",
+    "dueDate": "2026-06-17"
+  },
+  {
+    "id": "issue_060",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "change-request",
+    "title": "Refine dashboard activity copy #060",
+    "description": "Template seed issue 060 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Noah Klein",
+    "labels": [
+      "cache",
+      "approval"
+    ],
+    "updatedAt": "2026-04-04T17:30:00Z",
+    "dueDate": "2026-06-18"
+  },
+  {
+    "id": "issue_061",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Add approval status per portal page #061",
+    "description": "Template seed issue 061 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "template",
+      "frontend"
+    ],
+    "updatedAt": "2026-06-05T08:30:00Z",
+    "dueDate": "2026-06-19"
+  },
+  {
+    "id": "issue_062",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Fix stale project health indicator #062",
+    "description": "Template seed issue 062 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "accessibility",
+      "api"
+    ],
+    "updatedAt": "2026-05-06T09:30:00Z",
+    "dueDate": "2026-06-20"
+  },
+  {
+    "id": "issue_063",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Document TanStack Query key strategy #063",
+    "description": "Template seed issue 063 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Priya Nair",
+    "labels": [
+      "filters",
+      "health"
+    ],
+    "updatedAt": "2026-04-07T10:30:00Z",
+    "dueDate": "2026-06-21"
+  },
+  {
+    "id": "issue_064",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Add campaign filter to revenue widgets #064",
+    "description": "Template seed issue 064 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Tom Becker",
+    "labels": [
+      "pagination",
+      "docs"
+    ],
+    "updatedAt": "2026-06-08T11:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_065",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Create reusable admin table shell #065",
+    "description": "Template seed issue 065 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Mara Chen",
+    "labels": [
+      "approval",
+      "query"
+    ],
+    "updatedAt": "2026-05-09T12:30:00Z",
+    "dueDate": "2026-06-23"
+  },
+  {
+    "id": "issue_066",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Prevent overflowing labels on mobile #066",
+    "description": "Template seed issue 066 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Jon Bell",
+    "labels": [
+      "frontend",
+      "dashboard"
+    ],
+    "updatedAt": "2026-04-10T13:30:00Z",
+    "dueDate": "2026-06-24"
+  },
+  {
+    "id": "issue_067",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "change-request",
+    "title": "Add keyboard focus state to filters #067",
+    "description": "Template seed issue 067 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "api",
+      "analytics"
+    ],
+    "updatedAt": "2026-06-11T14:30:00Z",
+    "dueDate": "2026-06-25"
+  },
+  {
+    "id": "issue_068",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Persist table density preference locally #068",
+    "description": "Template seed issue 068 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Noah Klein",
+    "labels": [
+      "health",
+      "table"
+    ],
+    "updatedAt": "2026-05-12T15:30:00Z",
+    "dueDate": "2026-06-26"
+  },
+  {
+    "id": "issue_069",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Expose project status in API response #069",
+    "description": "Template seed issue 069 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "docs",
+      "ui"
+    ],
+    "updatedAt": "2026-04-13T16:30:00Z",
+    "dueDate": "2026-06-27"
+  },
+  {
+    "id": "issue_070",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Improve empty state for filtered tables #070",
+    "description": "Template seed issue 070 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "query",
+      "responsive"
+    ],
+    "updatedAt": "2026-06-14T17:30:00Z",
+    "dueDate": "2026-06-05"
+  },
+  {
+    "id": "issue_071",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Add grouped issue sections #071",
+    "description": "Template seed issue 071 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Priya Nair",
+    "labels": [
+      "dashboard",
+      "cache"
+    ],
+    "updatedAt": "2026-05-15T08:30:00Z",
+    "dueDate": "2026-06-06"
+  },
+  {
+    "id": "issue_072",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Refine dashboard activity copy #072",
+    "description": "Template seed issue 072 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Tom Becker",
+    "labels": [
+      "analytics",
+      "template"
+    ],
+    "updatedAt": "2026-04-16T09:30:00Z",
+    "dueDate": "2026-06-07"
+  },
+  {
+    "id": "issue_073",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Add approval status per portal page #073",
+    "description": "Template seed issue 073 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Mara Chen",
+    "labels": [
+      "table",
+      "accessibility"
+    ],
+    "updatedAt": "2026-06-17T10:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_074",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "change-request",
+    "title": "Fix stale project health indicator #074",
+    "description": "Template seed issue 074 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Jon Bell",
+    "labels": [
+      "ui",
+      "filters"
+    ],
+    "updatedAt": "2026-05-18T11:30:00Z",
+    "dueDate": "2026-06-09"
+  },
+  {
+    "id": "issue_075",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Document TanStack Query key strategy #075",
+    "description": "Template seed issue 075 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "responsive",
+      "pagination"
+    ],
+    "updatedAt": "2026-04-19T12:30:00Z",
+    "dueDate": "2026-06-10"
+  },
+  {
+    "id": "issue_076",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Add campaign filter to revenue widgets #076",
+    "description": "Template seed issue 076 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Noah Klein",
+    "labels": [
+      "cache",
+      "approval"
+    ],
+    "updatedAt": "2026-06-20T13:30:00Z",
+    "dueDate": "2026-06-11"
+  },
+  {
+    "id": "issue_077",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Create reusable admin table shell #077",
+    "description": "Template seed issue 077 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "template",
+      "frontend"
+    ],
+    "updatedAt": "2026-05-21T14:30:00Z",
+    "dueDate": "2026-06-12"
+  },
+  {
+    "id": "issue_078",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Prevent overflowing labels on mobile #078",
+    "description": "Template seed issue 078 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "accessibility",
+      "api"
+    ],
+    "updatedAt": "2026-04-22T15:30:00Z",
+    "dueDate": "2026-06-13"
+  },
+  {
+    "id": "issue_079",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Add keyboard focus state to filters #079",
+    "description": "Template seed issue 079 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Priya Nair",
+    "labels": [
+      "filters",
+      "health"
+    ],
+    "updatedAt": "2026-06-23T16:30:00Z",
+    "dueDate": "2026-06-14"
+  },
+  {
+    "id": "issue_080",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Persist table density preference locally #080",
+    "description": "Template seed issue 080 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Tom Becker",
+    "labels": [
+      "pagination",
+      "docs"
+    ],
+    "updatedAt": "2026-05-24T17:30:00Z",
+    "dueDate": "2026-06-15"
+  },
+  {
+    "id": "issue_081",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "change-request",
+    "title": "Expose project status in API response #081",
+    "description": "Template seed issue 081 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Mara Chen",
+    "labels": [
+      "approval",
+      "query"
+    ],
+    "updatedAt": "2026-04-25T08:30:00Z",
+    "dueDate": "2026-06-16"
+  },
+  {
+    "id": "issue_082",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Improve empty state for filtered tables #082",
+    "description": "Template seed issue 082 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Jon Bell",
+    "labels": [
+      "frontend",
+      "dashboard"
+    ],
+    "updatedAt": "2026-06-26T09:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_083",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Add grouped issue sections #083",
+    "description": "Template seed issue 083 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "api",
+      "analytics"
+    ],
+    "updatedAt": "2026-05-27T10:30:00Z",
+    "dueDate": "2026-06-18"
+  },
+  {
+    "id": "issue_084",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Refine dashboard activity copy #084",
+    "description": "Template seed issue 084 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Noah Klein",
+    "labels": [
+      "health",
+      "table"
+    ],
+    "updatedAt": "2026-04-28T11:30:00Z",
+    "dueDate": "2026-06-19"
+  },
+  {
+    "id": "issue_085",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Add approval status per portal page #085",
+    "description": "Template seed issue 085 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "docs",
+      "ui"
+    ],
+    "updatedAt": "2026-06-01T12:30:00Z",
+    "dueDate": "2026-06-20"
+  },
+  {
+    "id": "issue_086",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Fix stale project health indicator #086",
+    "description": "Template seed issue 086 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "query",
+      "responsive"
+    ],
+    "updatedAt": "2026-05-02T13:30:00Z",
+    "dueDate": "2026-06-21"
+  },
+  {
+    "id": "issue_087",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Document TanStack Query key strategy #087",
+    "description": "Template seed issue 087 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Priya Nair",
+    "labels": [
+      "dashboard",
+      "cache"
+    ],
+    "updatedAt": "2026-04-03T14:30:00Z",
+    "dueDate": "2026-06-22"
+  },
+  {
+    "id": "issue_088",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "change-request",
+    "title": "Add campaign filter to revenue widgets #088",
+    "description": "Template seed issue 088 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Tom Becker",
+    "labels": [
+      "analytics",
+      "template"
+    ],
+    "updatedAt": "2026-06-04T15:30:00Z",
+    "dueDate": "2026-06-23"
+  },
+  {
+    "id": "issue_089",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Create reusable admin table shell #089",
+    "description": "Template seed issue 089 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Mara Chen",
+    "labels": [
+      "table",
+      "accessibility"
+    ],
+    "updatedAt": "2026-05-05T16:30:00Z",
+    "dueDate": "2026-06-24"
+  },
+  {
+    "id": "issue_090",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Prevent overflowing labels on mobile #090",
+    "description": "Template seed issue 090 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Jon Bell",
+    "labels": [
+      "ui",
+      "filters"
+    ],
+    "updatedAt": "2026-04-06T17:30:00Z",
+    "dueDate": "2026-06-25"
+  },
+  {
+    "id": "issue_091",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Add keyboard focus state to filters #091",
+    "description": "Template seed issue 091 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "responsive",
+      "pagination"
+    ],
+    "updatedAt": "2026-06-07T08:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_092",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Persist table density preference locally #092",
+    "description": "Template seed issue 092 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Noah Klein",
+    "labels": [
+      "cache",
+      "approval"
+    ],
+    "updatedAt": "2026-05-08T09:30:00Z",
+    "dueDate": "2026-06-27"
+  },
+  {
+    "id": "issue_093",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Expose project status in API response #093",
+    "description": "Template seed issue 093 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "template",
+      "frontend"
+    ],
+    "updatedAt": "2026-04-09T10:30:00Z",
+    "dueDate": "2026-06-05"
+  },
+  {
+    "id": "issue_094",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Improve empty state for filtered tables #094",
+    "description": "Template seed issue 094 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "accessibility",
+      "api"
+    ],
+    "updatedAt": "2026-06-10T11:30:00Z",
+    "dueDate": "2026-06-06"
+  },
+  {
+    "id": "issue_095",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "change-request",
+    "title": "Add grouped issue sections #095",
+    "description": "Template seed issue 095 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Priya Nair",
+    "labels": [
+      "filters",
+      "health"
+    ],
+    "updatedAt": "2026-05-11T12:30:00Z",
+    "dueDate": "2026-06-07"
+  },
+  {
+    "id": "issue_096",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Refine dashboard activity copy #096",
+    "description": "Template seed issue 096 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Tom Becker",
+    "labels": [
+      "pagination",
+      "docs"
+    ],
+    "updatedAt": "2026-04-12T13:30:00Z",
+    "dueDate": "2026-06-08"
+  },
+  {
+    "id": "issue_097",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Add approval status per portal page #097",
+    "description": "Template seed issue 097 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Mara Chen",
+    "labels": [
+      "approval",
+      "query"
+    ],
+    "updatedAt": "2026-06-13T14:30:00Z",
+    "dueDate": "2026-06-09"
+  },
+  {
+    "id": "issue_098",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Fix stale project health indicator #098",
+    "description": "Template seed issue 098 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Jon Bell",
+    "labels": [
+      "frontend",
+      "dashboard"
+    ],
+    "updatedAt": "2026-05-14T15:30:00Z",
+    "dueDate": "2026-06-10"
+  },
+  {
+    "id": "issue_099",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Document TanStack Query key strategy #099",
+    "description": "Template seed issue 099 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "api",
+      "analytics"
+    ],
+    "updatedAt": "2026-04-15T16:30:00Z",
+    "dueDate": "2026-06-11"
+  },
+  {
+    "id": "issue_100",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Add campaign filter to revenue widgets #100",
+    "description": "Template seed issue 100 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Noah Klein",
+    "labels": [
+      "health",
+      "table"
+    ],
+    "updatedAt": "2026-06-16T17:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_101",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Create reusable admin table shell #101",
+    "description": "Template seed issue 101 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "docs",
+      "ui"
+    ],
+    "updatedAt": "2026-05-17T08:30:00Z",
+    "dueDate": "2026-06-13"
+  },
+  {
+    "id": "issue_102",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "change-request",
+    "title": "Prevent overflowing labels on mobile #102",
+    "description": "Template seed issue 102 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "query",
+      "responsive"
+    ],
+    "updatedAt": "2026-04-18T09:30:00Z",
+    "dueDate": "2026-06-14"
+  },
+  {
+    "id": "issue_103",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Add keyboard focus state to filters #103",
+    "description": "Template seed issue 103 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Priya Nair",
+    "labels": [
+      "dashboard",
+      "cache"
+    ],
+    "updatedAt": "2026-06-19T10:30:00Z",
+    "dueDate": "2026-06-15"
+  },
+  {
+    "id": "issue_104",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Persist table density preference locally #104",
+    "description": "Template seed issue 104 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Tom Becker",
+    "labels": [
+      "analytics",
+      "template"
+    ],
+    "updatedAt": "2026-05-20T11:30:00Z",
+    "dueDate": "2026-06-16"
+  },
+  {
+    "id": "issue_105",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Expose project status in API response #105",
+    "description": "Template seed issue 105 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Mara Chen",
+    "labels": [
+      "table",
+      "accessibility"
+    ],
+    "updatedAt": "2026-04-21T12:30:00Z",
+    "dueDate": "2026-06-17"
+  },
+  {
+    "id": "issue_106",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "bug",
+    "title": "Improve empty state for filtered tables #106",
+    "description": "Template seed issue 106 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Jon Bell",
+    "labels": [
+      "ui",
+      "filters"
+    ],
+    "updatedAt": "2026-06-22T13:30:00Z",
+    "dueDate": "2026-06-18"
+  },
+  {
+    "id": "issue_107",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "feature",
+    "title": "Add grouped issue sections #107",
+    "description": "Template seed issue 107 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "responsive",
+      "pagination"
+    ],
+    "updatedAt": "2026-05-23T14:30:00Z",
+    "dueDate": "2026-06-19"
+  },
+  {
+    "id": "issue_108",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "task",
+    "title": "Refine dashboard activity copy #108",
+    "description": "Template seed issue 108 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Noah Klein",
+    "labels": [
+      "cache",
+      "approval"
+    ],
+    "updatedAt": "2026-04-24T15:30:00Z",
+    "dueDate": "2026-06-20"
+  },
+  {
+    "id": "issue_109",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "change-request",
+    "title": "Add approval status per portal page #109",
+    "description": "Template seed issue 109 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "template",
+      "frontend"
+    ],
+    "updatedAt": "2026-06-25T16:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_110",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Fix stale project health indicator #110",
+    "description": "Template seed issue 110 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "accessibility",
+      "api"
+    ],
+    "updatedAt": "2026-05-26T17:30:00Z",
+    "dueDate": "2026-06-22"
+  },
+  {
+    "id": "issue_111",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Document TanStack Query key strategy #111",
+    "description": "Template seed issue 111 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Priya Nair",
+    "labels": [
+      "filters",
+      "health"
+    ],
+    "updatedAt": "2026-04-27T08:30:00Z",
+    "dueDate": "2026-06-23"
+  },
+  {
+    "id": "issue_112",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Add campaign filter to revenue widgets #112",
+    "description": "Template seed issue 112 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Tom Becker",
+    "labels": [
+      "pagination",
+      "docs"
+    ],
+    "updatedAt": "2026-06-28T09:30:00Z",
+    "dueDate": "2026-06-24"
+  },
+  {
+    "id": "issue_113",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "bug",
+    "title": "Create reusable admin table shell #113",
+    "description": "Template seed issue 113 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "high",
+    "assignee": "Mara Chen",
+    "labels": [
+      "approval",
+      "query"
+    ],
+    "updatedAt": "2026-05-01T10:30:00Z",
+    "dueDate": "2026-06-25"
+  },
+  {
+    "id": "issue_114",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "feature",
+    "title": "Prevent overflowing labels on mobile #114",
+    "description": "Template seed issue 114 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "urgent",
+    "assignee": "Jon Bell",
+    "labels": [
+      "frontend",
+      "dashboard"
+    ],
+    "updatedAt": "2026-04-02T11:30:00Z",
+    "dueDate": "2026-06-26"
+  },
+  {
+    "id": "issue_115",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "task",
+    "title": "Add keyboard focus state to filters #115",
+    "description": "Template seed issue 115 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "low",
+    "assignee": "Jana Seidel",
+    "labels": [
+      "api",
+      "analytics"
+    ],
+    "updatedAt": "2026-06-03T12:30:00Z",
+    "dueDate": "2026-06-27"
+  },
+  {
+    "id": "issue_116",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "change-request",
+    "title": "Persist table density preference locally #116",
+    "description": "Template seed issue 116 for testing search, filters, sorting, grouping and pagination.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Noah Klein",
+    "labels": [
+      "health",
+      "table"
+    ],
+    "updatedAt": "2026-05-04T13:30:00Z",
+    "dueDate": "2026-06-05"
+  },
+  {
+    "id": "issue_117",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Expose project status in API response #117",
+    "description": "Template seed issue 117 for testing search, filters, sorting, grouping and pagination.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assignee": "Lea Hofmann",
+    "labels": [
+      "docs",
+      "ui"
+    ],
+    "updatedAt": "2026-04-05T14:30:00Z",
+    "dueDate": "2026-06-06"
+  },
+  {
+    "id": "issue_118",
+    "projectId": "project_001",
+    "customerId": "customer_001",
+    "type": "feature",
+    "title": "Improve empty state for filtered tables #118",
+    "description": "Template seed issue 118 for testing search, filters, sorting, grouping and pagination.",
+    "status": "review",
+    "priority": "low",
+    "assignee": "Sam Rivera",
+    "labels": [
+      "query",
+      "responsive"
+    ],
+    "updatedAt": "2026-06-06T15:30:00Z",
+    "dueDate": null
+  },
+  {
+    "id": "issue_119",
+    "projectId": "project_002",
+    "customerId": "customer_002",
+    "type": "task",
+    "title": "Add grouped issue sections #119",
+    "description": "Template seed issue 119 for testing search, filters, sorting, grouping and pagination.",
+    "status": "done",
+    "priority": "medium",
+    "assignee": "Priya Nair",
+    "labels": [
+      "dashboard",
+      "cache"
+    ],
+    "updatedAt": "2026-05-07T16:30:00Z",
+    "dueDate": "2026-06-08"
+  },
+  {
+    "id": "issue_120",
+    "projectId": "project_003",
+    "customerId": "customer_003",
+    "type": "bug",
+    "title": "Refine dashboard activity copy #120",
+    "description": "Template seed issue 120 for testing search, filters, sorting, grouping and pagination.",
+    "status": "blocked",
+    "priority": "high",
+    "assignee": "Tom Becker",
+    "labels": [
+      "analytics",
+      "template"
+    ],
+    "updatedAt": "2026-04-08T17:30:00Z",
+    "dueDate": "2026-06-09"
+  }
+]

@@ -1,0 +1,85 @@
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+@import "@fontsource/inter/latin-600.css";
+@import "@fontsource/inter/latin-700.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-app-bg: oklch(97.7% 0.009 255);
+  --color-app-panel: oklch(99.2% 0.003 255);
+  --color-app-muted: oklch(63% 0.045 263);
+  --color-app-text: oklch(22% 0.05 262);
+  --color-app-border: oklch(90% 0.018 260);
+  --color-app-sidebar: oklch(25% 0.065 263);
+  --color-app-sidebar-soft: oklch(31% 0.065 263);
+  --color-app-primary: oklch(62% 0.21 257);
+  --color-app-primary-soft: oklch(94% 0.04 257);
+  --color-app-success: oklch(68% 0.19 151);
+  --color-app-warning: oklch(78% 0.16 78);
+  --color-app-danger: oklch(64% 0.22 24);
+  --color-app-violet: oklch(62% 0.2 300);
+  --color-app-shadow: oklch(30% 0.03 260 / 10%);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    color: var(--color-app-text);
+    background: var(--color-app-bg);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid oklch(76% 0.14 246 / 55%);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .admin-card {
+    border: 1px solid var(--color-app-border);
+    border-radius: 8px;
+    background: var(--color-app-panel);
+    box-shadow: 0 18px 45px var(--color-app-shadow);
+  }
+
+  .icon-button {
+    display: inline-flex;
+    width: 2.75rem;
+    height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: oklch(55% 0.06 263);
+    background: oklch(98.5% 0.005 255);
+    transition:
+      color 150ms ease,
+      background-color 150ms ease;
+  }
+
+  .icon-button:hover {
+    color: var(--color-app-primary);
+    background: var(--color-app-primary-soft);
+  }
+}

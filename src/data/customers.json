@@ -1,0 +1,5 @@
+[
+  { "id": "customer_001", "name": "Northstar Labs", "industry": "SaaS", "status": "active" },
+  { "id": "customer_002", "name": "Aperture Works", "industry": "Manufacturing", "status": "active" },
+  { "id": "customer_003", "name": "Luma Studio", "industry": "Commerce", "status": "paused" }
+]

@@ -1,0 +1,21 @@
+---
+import '../styles/app.css';
+
+const { title = 'Astro TanStack Demo' } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Open-source Astro and Svelte admin demo with TanStack Query and TanStack Table."
+    />
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
