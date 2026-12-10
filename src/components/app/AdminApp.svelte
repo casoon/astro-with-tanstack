@@ -269,6 +269,10 @@
             <p class={clsx('mt-2 text-sm leading-6 text-slate-300', sidebarCollapsed && 'sr-only')}>
               New issues are stored in this browser only. Reset anytime.
             </p>
+            <p class={clsx('mt-2 text-sm leading-6 text-slate-300', sidebarCollapsed && 'sr-only')}>
+              Astro pages with Svelte islands, as CASOON uses them for
+              <a href="https://www.casoon.de/astro-enterprise/" hreflang="de" class="text-sky-300 underline underline-offset-2 hover:text-white">Astro in the enterprise</a>.
+            </p>
           </div>
         </div>
       </nav>
